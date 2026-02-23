@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "question": "Have you experienced that whenever you yawn your eyes get a little watery? Have you ever wondered how this happens?",
+    "answer": "You’ve probably noticed that your facial muscles contract when you yawn, including the area around your eyes. This puts pressure on tear-producing glands (lacrimal glands) and, before you know it, your eyes fill with tears.",
+    "link": "https://www.healthline.com/health/why-do-my-eyes-water-when-i-yawn"
+  },
+  {
+    "id": 2,
+    "question": "Well this question is related to first one, why do we yawn? Your answer in first place for this will be we yawn when we are tired or bored... But let see what our answer says?",
+    "answer": "Yawning is a common but perplexing human function. Scientists have several theories for why we yawn, but none of them are certain. Common triggers of yawning include tiredness, boredom, waking up and stress. Seeing or hearing other people yawn can also cause you to yawn. Another popular explanation is that yawning is your body’s way of cooling your warm brain. The theory is that you will yawn more in situations where you’re overheated. Deep breaths and open mouths have been shown to cool the brain a little. However, more research is needed to confirm how true this theory is.",
+    "link": "https://www.healthline.com/health/why-do-we-yawn"
+  },
+  {
+    "id": 3,
+    "question": "This question may seem weird but have you ever wondered why we have eyebrows? What's the purpose of eyebrows on our body?",
+    "answer": "Eyebrows help keep moisture (like sweat and rain) out of our eyes, ensuring clear vision. They play a role in communication through facial expressions, enhancing non-verbal cues. They can trap dust and pollen, protecting the eyes from debris. The shape and direction of eyebrows help channel moisture away from the eyes, directing it to the sides of the face. Overall, eyebrows serve both protective and communicative functions.",
+    "link": "https://www.healthline.com/health/why-do-we-have-eyebrows"
+  },
+  {
+    "id": 4,
+    "question": "There is a sunny pleasant day out there, but as soon as you step out of your house or come into your balcony to get some sun, you notice that you sneeze 1-2 times. Have you ever wondered why this happens?",
+    "answer": "Sneezing in sunlight is known as the photic sneeze reflex, caused by a mix-up in nerve signals when exposed to bright light. This reflex is thought to result from crossed signals in the nervous system, particularly involving the trigeminal nerve. When bright light hits the eyes, it causes the pupils to constrict, and this signal may inadvertently stimulate the trigeminal nerve, leading to a sneeze.",
+    "link": "https://www.healthline.com/health/photic-sneeze-reflex"
+  },
+  {
+    "id": 5,
+    "question": "Oh what a sunny day outside, but suddenly your curious mind asks you why the sky is blue and not any other color?",
+    "answer": "The sky is blue because the Earth’s atmosphere scatters sunlight in all directions, and blue light is scattered more than other colors because it travels as shorter, smaller waves.",
+    "link": "https://www.scienceabc.com/nature/why-is-the-sky-blue.html"
+  },
+  {
+    "id": 6,
+    "question": "Have you ever wondered why some people have fair skin and some have dark skin?",
+    "answer": "Skin color differences mainly come from melanin, a pigment made by skin cells. Genes decide how much melanin your body makes. More melanin means darker skin; less melanin means lighter skin. People whose ancestors lived near the equator, where sunlight is strong, developed more melanin to protect against UV rays. People from colder, less sunny places evolved lighter skin to help produce enough vitamin D.",
+    "link": "https://www.scienceabc.com/humans/melanin-pigment-definition-meaning-skin-color.html"
+  }
+]
